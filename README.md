@@ -105,7 +105,7 @@ This prototype validates:
 ##  My Role — *Lorenna Solis Rivera, Software Engineer*
 I served as the **sole developer** and primary technical lead for the IRL prototype, and contributed to research and presentation materials as part of a two-person team.
 
-### **Engineering (100% led by me)**
+### **Engineering**
 - Developed the full SwiftUI interface and content feed structure  
 - Created reusable UI components and navigation patterns  
 - Implemented AVKit video playback  
